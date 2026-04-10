@@ -1,4 +1,4 @@
-# Quality Assurance Tooling
+# Quality Workflow and Tools
 
 Cette page reprend les outils qu'on utilise réellement dans le projet pour garder une qualité correcte du code.
 
