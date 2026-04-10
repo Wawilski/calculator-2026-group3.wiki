@@ -1,42 +1,42 @@
 # Quality Workflow and Tools
 
-Cette page reprend les outils qu'on utilise réellement dans le projet pour garder une qualité correcte du code.
+This page summarizes the tools we actually use in the project to keep code quality at a good level.
 
-## Intégration continue
+## Continuous Integration
 
-- **GitHub Actions** lance automatiquement les workflows sur `master` et `dev`.
-- Dans ces workflows, on fait le build, les tests, puis les checks qualité.
+- **GitHub Actions** runs workflows automatically on `master` and `dev`.
+- In these workflows, we run the build, tests, and quality checks.
 
 ## Tests
 
-- **JUnit 5** pour les tests unitaires.
-- **Cucumber** pour les scénarios BDD.
-- Commande principale:
+- **JUnit 5** is used for unit tests.
+- **Cucumber** is used for BDD scenarios.
+- Main command:
 
 ```bash
 mvn test
 ```
 
-## Couverture
+## Coverage
 
-- **JaCoCo** génère le rapport de couverture.
-- Rapport local:
+- **JaCoCo** generates the coverage report.
+- Local report path:
 
 ```text
 target/site/jacoco/
 ```
 
-- Les badges de couverture sont aussi mis à jour via CI.
+- Coverage badges are also updated through CI.
 
-## Analyse statique
+## Static Analysis
 
-- **SonarCloud** (écosystème SonarQube) est utilisé pour suivre la qualité globale.
-- On s'en sert surtout pour voir les problèmes de maintenabilité, fiabilité et dette technique.
+- **SonarCloud** (SonarQube ecosystem) is used to track overall code quality.
+- We mainly use it to monitor maintainability, reliability, and technical debt.
 
-## Vérification complète avant livraison
+## Full Verification Before Delivery
 
 ```bash
 mvn clean install
 ```
 
-Cette commande compile, lance les tests et exécute les plugins qualité configurés dans le projet.
+This command compiles the project, runs tests, and executes the configured quality plugins.
